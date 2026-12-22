@@ -39,6 +39,22 @@ A LangGraph-based multi-agent orchestrator, short-lived session coordination, lo
 
 *Can we make code quality easier to observe and act on during everyday development?*
 
+### Gloire et Pouvoir — A medieval throne race, reborn on mobile
+
+[Gloire et Pouvoir](https://gloireetpouvoir.com) is an asynchronous, turn-based medieval strategy game on iOS and Android. Originally created by Cyril André (alias Kalan) in 2000 and played for over 20 years, it is now reborn on mobile and published by Lilarisz.
+
+Up to 10 players compete for the throne on a map of medieval Scandinavia through secret simultaneous orders — finances, military, and diplomacy — with Elo rankings and animated turn chronicles. It is built on a modern mobile and cloud backend stack (**Flutter**, **.NET / ASP.NET Core**, **Azure**); the repositories are private.
+
+*How do you bring a game that lasted twenty years onto mobile without losing the decisions that made it last?*
+
+### Chimera Champions — Breeding, training, and tournament battling
+
+A fantasy creature breeding, training, and tournament battling mobile game, currently in active development. It combines creature crossbreeding and collection with training and competitive arena and tournament progression.
+
+The client is built with **Flutter** (Clean/Onion Architecture, MVVM with Riverpod) and a **.NET / ASP.NET Core** + **EF Core** backend. The repositories are private.
+
+*How do you keep a growing game architecture clean while the product is still taking shape?*
+
 ## Engineering principles
 
 - **Understand before implementing.** A technically correct solution to the wrong problem is still a failure.
