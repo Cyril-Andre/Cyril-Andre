@@ -27,7 +27,7 @@ An experimental **local-first** development environment with open-weight models 
 
 The working foundation includes LM Studio + MLX, OpenCode, Spec Kit, LiteLLM and Langfuse, with a reversible installer. A local Kanban board is the first implementation pilot.
 
-A LangGraph-based multi-agent orchestrator, short-lived session coordination, loop detection, and explicit cloud approval are **planned, not yet implemented**.
+A working **TDD orchestrator** now drives the local agents. Work runs in batches of at most 5 tasks, each in a fresh session, because long sessions degraded and looped. A tester agent writes failing tests first (**RED**); the tests are then frozen by sha256 fingerprint; a developer agent makes them pass (**GREEN**). Barriers are checked by code, not by the model: file scope, frozen tests unchanged, test results, and the task checklist. Each phase allows up to 3 attempts; after that the diff is saved, the working copy restored, and a human decides. Commits stay local, with no automatic push or merge, and no automatic cloud fallback: going to the cloud requires explicit human approval.
 
 *How far can autonomous software development go with local models while keeping human checkpoints?*
 
